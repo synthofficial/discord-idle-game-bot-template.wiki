@@ -1,11 +1,9 @@
-You can easily access your database using the below line in any file:
+# Using Prisma globally
+
+In order to use Prisma in any file, you can just import it from ```database.ts```
 
 ```
-import { prisma } from "/path/to/database"
-```
+# Example as a Slash Command
 
-For example, this is how you would import it inside of a Slash Command.
-
-```
-import { prisma } from "../Client/database"
+import { prisma } from "../Client/database";
 ```

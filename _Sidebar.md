@@ -7,6 +7,8 @@
 - [[Using prisma globally]]
 - [[Creating database model]]
 
+### 🧑‍💻 Development
+- [[Creating a slash command]]
 ---
 
 ### 🔗 Quick Links
