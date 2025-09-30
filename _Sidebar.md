@@ -9,6 +9,7 @@
 
 ### 🧑‍💻 Development
 - [[Creating a slash command]]
+- [[Interacting with the database]]
 ---
 
 ### 🔗 Quick Links
