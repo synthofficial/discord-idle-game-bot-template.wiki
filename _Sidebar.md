@@ -1,10 +1,11 @@
 ## 📚 Navigation
 
-### Getting Started
+### 📜 Getting Started
 - [[Home]]
 
-### Database
+### ⚡ Database
 - [[Using prisma globally]]
+- [[Creating database model]]
 
 ---
 
